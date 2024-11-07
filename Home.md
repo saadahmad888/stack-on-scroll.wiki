@@ -43,6 +43,14 @@ function App() {
 export default App;
 ```
 
+## 📺 Demo
+
+Check out the Stack-on-scroll in action:
+
+[View Demo Site](https://stack-on-scroll.vercel.app/).
+
+![Stack on Scroll Demo](https://s11.gifyu.com/images/SyEJH.gif)
+
 ## Configuration Options
 
 - `index`: Add index number on "Card" Component.
