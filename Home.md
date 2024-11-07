@@ -45,7 +45,7 @@ export default App;
 
 ## Configuration Options
 
-- `index`: Add index numbers on Card Component.
+- `index`: Add index number on "Card" Component.
 
 Example:
 
